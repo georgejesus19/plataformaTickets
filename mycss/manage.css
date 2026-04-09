@@ -1,0 +1,114 @@
+body {
+  background-color: #ececec;
+  color: #ffffff;
+}
+
+h1{
+  color:black;
+  text-align:center;
+}
+
+.minha-tabela {
+  width: 100%;
+  border-collapse: separate;  /* para bordas arredondadas funcionarem */
+  border-spacing: 0;
+  background-color: #ececec;
+  color: #000000;
+  font-family: sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 1.5px;
+  overflow: hidden;  /* para que os cantos arredondados contenham o conteúdo */
+  text-align: center;
+  margin-bottom: 3%;
+  margin-top: 2%;
+}
+
+.minha-tabela thead {
+  background-color: #1D8995;
+  color: #ffffff;
+}
+
+.minha-tabela thead th {
+  padding: 14px 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.minha-tabela tbody td {
+  padding: 14px 20px;
+  border-bottom: 1px solid #ddd;
+  text-align:center;
+  vertical-align: middle;
+}
+
+.minha-tabela tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.minha-tabela tbody tr {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.minha-tabela tbody tr:hover {
+  background-color: #EC6625;
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: inset 0 0 10px rgba(241, 58, 17, 0.5);
+}
+
+
+select {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    font-size: 16px;
+    color: #333;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select:hover {
+    border-color: #999;
+}
+
+select:focus {
+    border-color:#f13a11;
+    outline: none;
+}
+
+
+/*
+.hero-image {
+  background-image: url('../images/managment.jpg'); 
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-align: center;
+}
+
+
+.hero-image::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); 
+  z-index: 1;
+}
+
+
+.hero-text {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.btn{
+  border:none;
+}
+/*

@@ -1,0 +1,32 @@
+footer {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  background-color:black;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;  
+}
+
+/*.fixed-bottom {position: fixed; bottom: 0; width: 100%; padding: 10px;}*/
+
+#imgAESA {
+  object-fit: cover; /* garante que a imagem preencha sem distorcer */
+  border-radius: 100%; /* torna a imagem redonda */
+  height: 80px;
+
+}
+
+#link1, #link2 {
+  color: white;
+  text-decoration: none;
+}
+
+ 
+/*
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+  */
+
